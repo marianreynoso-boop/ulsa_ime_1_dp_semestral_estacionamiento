@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 3: REGISTRO DE SALIDA
-// Responsable: [nombre y matricula]
+// Responsable: Marian Reynoso
 //
 // Que hace:
 //   - Pide el codigo del lote.
@@ -46,3 +46,12 @@
 //        tipo era?
 //
 // ---------- Escribe aqui tus funciones ----------
+bool liberarCajon (Cajon* cajon)
+    if cajon == nullptr;
+    return false;
+switch{
+ cajon->ocupado=false; 
+}
+
+Cajon* registrarSalida (Estacionamiento& est)
+leerCadena ("Codigo de lote")
