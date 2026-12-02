@@ -63,3 +63,12 @@ buscarTipo(Estacionamiento&est,const std::string&nopmbre){
     }
     return nullptr;
 }
+
+void mostrarTipos(const Estacionamiento&est){
+    std::cout <<"Tipos validos:" << std::endl;
+    for(int i = 0; i<NUM_TIPOS;i++){
+      std::cout <<est.tipos[i].nombre <<
+    std::endl;
+    }
+   
+}
