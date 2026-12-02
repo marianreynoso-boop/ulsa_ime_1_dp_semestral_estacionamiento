@@ -3,7 +3,7 @@
 // =====================================================
 // MODULO 1: CATALOGO DE TIPOS
 // Responsable: [nombre y matricula]
-//
+//Marian Reynoso
 // Que hace:
 //   - Llena el catalogo del Estacionamiento a partir de CATALOGO_INICIAL.
 //   - Busca un tipo por su nombre, sin distinguir mayusculas.
@@ -47,3 +47,19 @@
 // mismo arreglo da cuantos elementos hay entre ellos.
 //
 // ---------- Escribe aqui tus funciones ----------
+voud inicializarCatalogo(Estacionamiento&est) {
+    for (int i = 0: i<NUM_TIPOS;++){
+        est.tipos[i] = CATALOGO_INICIAL[i];
+    }
+}
+TipoVehiculo*
+buscarTipo(Estacionamiento&est,const std::string&nopmbre){
+    std::string buscado =
+    aMayusculas(nombre);
+    for (int i= 0; i<NUM_TIPOS;i++){
+        if (est.tipos[i].nombre == buscado){
+            return &est.tipos[i];
+        }
+    }
+    return nullptr;
+}
