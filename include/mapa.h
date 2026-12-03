@@ -66,4 +66,10 @@ else if (estacionamiento.cajones[fila][columna].ocupado){
     std::cout << std::right << std::setw(3)
     << "X";
 }
+else{
+    std::cout << std::right << std::setw(3)
+    <<".";
+}
+}
+std::cout <<'\n';
 }
