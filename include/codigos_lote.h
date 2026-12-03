@@ -80,5 +80,12 @@ inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
         std::cout << "Codigo de lote no valido.\n";
         return nullptr;
     }
-    
+
+    std::string tipo = codigoMayusculas.substr(0, guion);
+    std::string numeroTexto = codigoMayusculas.substr(guion + 1);
+
+    if (tipo.empty() || numeroTexto.empty()) {
+        std::cout << "Codigo de lote no valido.\n";
+        return nullptr;
+    }
 }
