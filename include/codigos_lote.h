@@ -19,6 +19,7 @@
 // =====================================================
 
 #include <string>
+#include <cctype>
 
 #include "utilerias.h"
 #include "estacionamiento.h"
@@ -51,3 +52,20 @@
 //     // Si no hay guion, find devuelve std::string::npos.
 //
 // ---------- Escribe aqui tus funciones ----------
+
+inline std::string armarCodigoLote(const Estacionamiento& est, int fila, int columna) {
+
+    std::string tipo = est.tipos[fila].nombre;
+
+    int numeroCajon = columna + 1;
+
+    std::string numeroTexto = std::to_string(numeroCajon); // convierte el numero a texto
+
+    if (numeroCajon < 10) {
+        numeroTexto = "0" + numeroTexto;
+    }
+
+    std::string codigo = tipo + "-" + numeroTexto;
+
+    return codigo;
+}
