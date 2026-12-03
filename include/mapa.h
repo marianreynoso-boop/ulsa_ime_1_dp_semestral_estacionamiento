@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 5: MAPA DEL ESTACIONAMIENTO
-// Responsable: [nombre y matricula]
+// Responsable: [Gilberto Cantu-26078]
 //
 // Que hace:
 //   - Muestra la matriz de cajones: X para ocupado, . para libre y
