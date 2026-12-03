@@ -59,13 +59,13 @@ inline std::string armarCodigoLote(const Estacionamiento& est, int fila, int col
 
     int numeroCajon = columna + 1;
 
-    std::string numeroTexto = std::to_string(numeroCajon); // convierte el numero a texto
+    std::string numeroTexto = std::to_string(numeroCajon); // convierte el número a texto
 
     if (numeroCajon < 10) {
         numeroTexto = "0" + numeroTexto;
     }
 
-    std::string codigo = tipo + "-" + numeroTexto;
+    std::string codigo = tipo + "-" + numeroTexto; // junta letras, guión y número para el código de cajón
 
     return codigo;
 }
@@ -99,6 +99,21 @@ inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
     }
 
     if (fila == -1) {
+        std::cout << "Codigo de lote no valido.\n";
+        return nullptr;
+    }
+
+    for (char caracter : numeroTexto) {  // revisa cada caracter de numeroTexto de que sean numeros y no letras
+        if (!std::isdigit(static_cast<unsigned char>(caracter))) {
+            std::cout << "Codigo de lote no valido.\n";
+            return nullptr;
+        }
+    }
+
+    int numeroCajon = std::stoi(numeroTexto); // convierte el numero de cajon a entero
+    int capacidad = est.tipos[fila].capacidad; // obtiene la capacidad del tipo de carro
+
+    if (numeroCajon < 1 || numeroCajon > capacidad) {
         std::cout << "Codigo de lote no valido.\n";
         return nullptr;
     }
