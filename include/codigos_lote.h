@@ -88,4 +88,18 @@ inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
         std::cout << "Codigo de lote no valido.\n";
         return nullptr;
     }
+
+    int fila = -1;
+
+    for (int i = 0; i < NUM_TIPOS; i++) {  // busca el tipo de carro
+        if (est.tipos[i].nombre == tipo) {
+            fila = i;
+            break;
+        }
+    }
+
+    if (fila == -1) {
+        std::cout << "Codigo de lote no valido.\n";
+        return nullptr;
+    }
 }
