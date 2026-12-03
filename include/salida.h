@@ -56,17 +56,21 @@ bool liberarCajon (Cajon* cajon){
 }  
 
 
-Cajon* registrarSalida (Estacionamiento& est)
-leerCadena ("Codigo de lote"){
+Cajon* registrarSalida (Estacionamiento& est){
+std::string codigo = leerCadena ("Codigo de lote: ");
    codigo =aMayusculas (codigo);
-    return resultado;
+
+Cajon* cajon = buscarCajon(est, codigo);
+    if (cajon == nullptr){
+     std::cout<< "Error: codigo invalido o lote inexistente. \n";
+        return nullptr;   
+    } 
+    if (!liberarCajon (cajon)) {
+        std::cout << "Error: El lote ya estaba libre. \n";
+        return nullptr;
+    }
+    std::cout << "Salida registrada.\n";
+std::cout << "Lote liberado: " << codigo << "\n";
+return cajon;
+
 }
-Cajon* buscarCajon(est, codigo);{
-    if cajon == nullptr liberarCajon (Cajon* cajon){
-        cajon->ocupado=false;
-        std::cout << "Lote Libre. \n";
-        return nullptr;
-    }
-        std::cout<< "Error: codigo invalido o lote inexistente. \n";
-        return nullptr;
-    }
