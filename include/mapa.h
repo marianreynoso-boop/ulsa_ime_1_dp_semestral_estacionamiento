@@ -58,4 +58,8 @@ inline void mostrarFilaMapa(
 for (int columna = 0;
 columna < MAX_CAJONES;
 ++columna) { 
+if (columna >= estacionamiento.tipos[fila].capacidad) {
+    std::cout << std::right << std::setw(3)
+<< "-";
+}
 }
