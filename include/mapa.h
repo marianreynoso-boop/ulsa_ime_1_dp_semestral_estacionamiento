@@ -40,7 +40,6 @@
 //     std::cout << std::right << std::setw(3) << 1;
 //
 // ---------- Escribe aqui tus funciones ----------
-Muestra el encabezado del mapa
 inline void mostrarEncabezadoMapa(){
 std::cout << "/n--- MAPA DEL ESTACIONAMIENTO ---/n";
 std::cout << std::left << std::setw(12) << "TIPO";
@@ -48,5 +47,5 @@ for (int columna = 0; columna < MAX_CAJONES; ++columna) {
     std::cout <<std::right << std::setw(3)
 <<columna + 1;
 }
-std::cout << '/n';
+std::cout << '\n';
 } 
