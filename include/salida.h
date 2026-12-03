@@ -46,12 +46,15 @@
 //        tipo era?
 //
 // ---------- Escribe aqui tus funciones ----------
-bool liberarCajon (Cajon* cajon)
-    if cajon == nullptr;
+bool liberarCajon (Cajon* cajon){
+   if (cajon == nullptr || !cajon->ocupado){
     return false;
-switch{
- cajon->ocupado=false; 
-}
+   }
+ cajon->ocupado=false;
+ return true;
+    
+}  
+
 
 Cajon* registrarSalida (Estacionamiento& est)
 leerCadena ("Codigo de lote"){
