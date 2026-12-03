@@ -73,3 +73,12 @@ else{
 }
 std::cout <<'\n';
 }
+inline void mostrarMapa(
+const Estacionamiento& estacionamiento    
+) {
+    mostrarEncabezadoMapa();
+    for (int fila = 0; fila < NUM_TIPOS; ++fila) {
+        mostrarFilaMapa(estacionamiento, fila);
+    }
+std::cout <<"\nX: ocupado  .: libre  -: no existe\n";
+}
