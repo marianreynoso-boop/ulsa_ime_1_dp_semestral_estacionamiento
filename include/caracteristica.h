@@ -23,16 +23,28 @@
 // ---------- Equipo 4: ticket de salida ----------
 //
 // 1. ¿Donde guardas la tarifa de cada tipo? Revisa las pistas del
-//    TipoVehiculo y el CATALOGO_INICIAL. 
-    
+//    TipoVehiculo y el CATALOGO_INICIAL.
+//    Se guarda como un campo dentro de TipoVehiculo (por ejemplo, int tarifa = 0)
+//    y se inicializa en CATALOGO_INICIAL.
+//
 // 2. El folio nunca se repite. ¿A que registro le pertenece?
+//    Pertenece a Estacionamiento (por ejemplo, siguienteFolio), y va aumentando
+//    con cada ticket que se emite.
+//
 // 3. Con un apuntador al cajon que salio, ¿como sabes su tipo y su lote?
+//    Desde el apuntador al cajon saco su codigo de lote (ej. "SUV-01") y con el
+//    indice/fila de su tipo en el catalogo obtengo su TipoVehiculo (nombre y tarifa).
+//
 // 4. Para el resumen, ¿que datos acumulas con cada ticket y a que
 //    registro le pertenecen?
+//    Se acumulan en Estacionamiento: la cantidad de tickets emitidos y el total
+//    cobrado (sumando la tarifa del tipo).
+//
 // 5. ¿Como imprimes el folio con 4 digitos (0001)? Revisa setw y setfill:
 //
 //     std::cout << std::setfill('0') << std::setw(4) << folio
-//               << std::setfill(' ');   // regresa el relleno a espacios
+//               << std::setfill(' ');   // regresa el relleno a espacios.
+
 
 
 
