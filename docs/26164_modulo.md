@@ -48,6 +48,57 @@ FUNCIÓN armarCodigoLote(estacionamiento, fila, columna)
     Devolver el código del cajón
 
 FIN FUNCIÓN
+
+FUNCIÓN buscarCajon(est, codigo)
+
+    Convertir el código recibido a mayúsculas
+
+    Buscar la posición del guion
+
+    SI no existe el guion ENTONCES
+        Mostrar mensaje de código no válido
+        Devolver nullptr
+    FIN SI
+
+    Separar el código en dos partes:
+        Obtener el tipo de vehículo
+        Obtener el número del cajón
+
+    SI el tipo o el número están vacíos ENTONCES
+        Mostrar mensaje de código no válido
+        Devolver nullptr
+    FIN SI
+
+    Buscar el tipo de vehículo en el catálogo
+
+    SI el tipo de vehículo no existe ENTONCES
+        Mostrar mensaje de código no válido
+        Devolver nullptr
+    FIN SI
+
+    Recorrer el número del cajón carácter por carácter
+
+        SI algún carácter no es un dígito ENTONCES
+            Mostrar mensaje de código no válido
+            Devolver nullptr
+        FIN SI
+
+    Convertir el número del cajón a entero
+
+    Obtener la capacidad del tipo de vehículo encontrado
+
+    SI el número del cajón es menor que 1 O es mayor que la capacidad del tipo ENTONCES
+        Mostrar mensaje de código no válido
+        Devolver nullptr
+    FIN SI
+
+    Restar 1 al número del cajón para obtener su columna
+
+    Obtener el apuntador al cajón correspondiente de la matriz
+
+    Devolver el apuntador al cajón
+
+FIN FUNCIÓN
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
