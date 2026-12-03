@@ -69,3 +69,16 @@ inline std::string armarCodigoLote(const Estacionamiento& est, int fila, int col
 
     return codigo;
 }
+
+inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
+
+    std::string codigoMayusculas = aMayusculas(codigo); // convierte el codigo a mayusculas
+
+    std::size_t guion = codigoMayusculas.find('-'); // busca la posicion del guion
+
+    if (guion == std::string::npos) {
+        std::cout << "Codigo de lote no valido.\n";
+        return nullptr;
+    }
+    
+}
