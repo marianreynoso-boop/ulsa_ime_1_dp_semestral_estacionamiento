@@ -54,4 +54,19 @@ switch{
 }
 
 Cajon* registrarSalida (Estacionamiento& est)
-leerCadena ("Codigo de lote")
+leerCadena ("Codigo de lote"){
+    inline std::string aMayusculas(const std::string& texto) {
+    std::string resultado = texto;
+    for (char& c : resultado) {
+        c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+    }
+    return resultado;
+}
+Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo);{
+    if cajon == nullptr {
+        std::cout<< "Error: codigo invalido o lote inexistente. \n";
+        return nullptr;
+    }
+}
+
+}
