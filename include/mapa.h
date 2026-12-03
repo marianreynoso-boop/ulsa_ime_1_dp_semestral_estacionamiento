@@ -62,4 +62,8 @@ if (columna >= estacionamiento.tipos[fila].capacidad) {
     std::cout << std::right << std::setw(3)
 << "-";
 }
+else if (estacionamiento.cajones[fila][columna].ocupado){
+    std::cout << std::right << std::setw(3)
+    << "X";
+}
 }
