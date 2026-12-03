@@ -49,3 +49,13 @@ for (int columna = 0; columna < MAX_CAJONES; ++columna) {
 }
 std::cout << '\n';
 } 
+inline void mostrarFilaMapa(
+    const Estacionamiento& estacionamiento,
+    int fila 
+){ 
+    std::cout << std::left << std::setw(12)
+    << estacionamiento.tipos[fila].nombre;
+for (int columna = 0;
+columna < MAX_CAJONES;
+++columna) { 
+}

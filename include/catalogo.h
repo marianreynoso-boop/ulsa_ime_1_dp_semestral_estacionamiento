@@ -47,13 +47,13 @@
 // mismo arreglo da cuantos elementos hay entre ellos.
 //
 // ---------- Escribe aqui tus funciones ----------
-voud inicializarCatalogo(Estacionamiento&est) {
+void inicializarCatalogo(Estacionamiento&est) {
     for (int i = 0: i<NUM_TIPOS;++){
         est.tipos[i] = CATALOGO_INICIAL[i];
     }
 }
 TipoVehiculo*
-buscarTipo(Estacionamiento&est,const std::string&nopmbre){
+buscarTipo(Estacionamiento&est,const std::string&nombre){
     std::string buscado =
     aMayusculas(nombre);
     for (int i= 0; i<NUM_TIPOS;i++){
