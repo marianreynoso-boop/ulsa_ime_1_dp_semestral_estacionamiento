@@ -72,11 +72,11 @@ inline std::string armarCodigoLote(const Estacionamiento& est, int fila, int col
 
 inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
 
-    std::string codigoMayusculas = aMayusculas(codigo); // convierte el codigo a mayusculas
+    std::string codigoMayusculas = aMayusculas(codigo); // convierte el código a mayúsculas
 
-    std::size_t guion = codigoMayusculas.find('-'); // busca la posicion del guion
+    std::size_t guion = codigoMayusculas.find('-'); // busca la posición del guión
 
-    if (guion == std::string::npos) {
+    if (guion == std::string::npos) {  // checa si el código tiene guión
         std::cout << "Codigo de lote no valido.\n";
         return nullptr;
     }
@@ -98,7 +98,7 @@ inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
         }
     }
 
-    if (fila == -1) {
+    if (fila == -1) {  // revisa si el tipo de carro existe
         std::cout << "Codigo de lote no valido.\n";
         return nullptr;
     }
@@ -117,4 +117,8 @@ inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo) {
         std::cout << "Codigo de lote no valido.\n";
         return nullptr;
     }
+
+    int columna = numeroCajon - 1;
+
+    return &est.cajones[fila][columna]; // devuelve el apuntador al cajón
 }
