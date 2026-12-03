@@ -61,7 +61,7 @@ std::string codigo = leerCadena ("Codigo de lote: ");
    codigo =aMayusculas (codigo);
 
 Cajon* cajon = buscarCajon(est, codigo);
-    if cajon == nullptr{
+    if (cajon == nullptr){
      std::cout<< "Error: codigo invalido o lote inexistente. \n";
         return nullptr;   
     } 
