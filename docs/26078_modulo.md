@@ -9,13 +9,15 @@
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+[Mi módulo se encarga de mostrar el mapa del estacionamiento en la consola, indicando los cajones que están ocupados, libres o que no existen según la capacidad de cada tipo de vehículo. Esto le permite al usuario visualizar de manera rápida y ordenada el estado de los espacios disponibles.]
 
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+[Entradas: El módulo recibe como parámetro una estructura Estacionamiento por referencia constante, que contiene los tipos de vehículos, sus capacidades y el estado de cada cajón. No solicita datos directamente por teclado.
+
+Salidas: Imprime en la consola el mapa del estacionamiento, mostrando el nombre de cada tipo de vehículo y los números de los cajones. Utiliza X para indicar un cajón ocupado, . para uno libre y - para uno que no existe. El módulo no devuelve ningún valor.]
 
 ## 4. Receta
 
