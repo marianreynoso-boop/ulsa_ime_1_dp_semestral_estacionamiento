@@ -82,12 +82,12 @@ y agregue MostrarMapa:donde recorre todos los tipos de vehiculos y organiza la i
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Aprendí a trabajar con estructuras, arreglos, matrices y funciones en C++. También comprendí la importancia de dividir un programa en módulos para que sea más fácil de organizar, entender y corregir. Además, aprendí a trabajar en equipo y a integrar mi código con el de mis compañeros.]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Creo que lo que más me va a servir es aprender a resolver problemas mediante la programación y organizar el código usando funciones y estructuras. Esto será importante en mi carrera de mecatrónica, porque podré utilizar la programación para controlar sistemas, automatizar procesos y desarrollar proyectos tecnológicos.]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Para el siguiente semestre, trataría de organizar mejor mi tiempo y comenzar los proyectos con más anticipación. También buscaría probar mi código desde el principio y comunicarme más con mis compañeros para evitar errores al momento de integrar los módulos.]
