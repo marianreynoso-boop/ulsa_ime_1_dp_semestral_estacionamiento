@@ -27,10 +27,11 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 ## 4. Receta
 
 Tu receta en pseudocódigo, escrita antes de programar.
-
-```
-[Inserta aquí tu respuesta]
-```
+Catalogo de tipos
+inicializarCatalogo(catalogo)
+catalogo[0] = SUV, capacidad 2, tarifa 40
+catalogo[1] = SEDAN, capacidad 2, tarifa 30
+catalogo [2] = COMPACTO, capacidad 3, tarifa 20
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
