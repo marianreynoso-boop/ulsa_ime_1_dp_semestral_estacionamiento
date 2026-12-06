@@ -15,7 +15,7 @@
 | 1 | [26162] | [Nathaly Valdes] | [nathalyvaldes-droid] | Catálogo de tipos |
 | 2 | [26110] | [Lucia Tavares] | [luciatavarespinosa] | Registro de entrada |
 | 3 | [26082] | [Marian Reynoso] | [marianreynoso-boop] | Registro de salida |
-| 4 | [26164] | [Maximiliano Muños] | [MaximilianoM08] | Códigos de lote |
+| 4 | [26164] | [Maximiliano Muñoz] | [MaximilianoM08] | Códigos de lote |
 | 5 | [26078] | [Gilberto Cantu] | [CantuGP11] | Mapa del estacionamiento |
 | 6 | [26146] | [Oliver Lopez] | [oliverlopez-svg] | Característica única |
 
@@ -25,7 +25,10 @@
 
 Escriban las opciones del menú en el orden en que aparecen en el programa.
 
-[Inserta aquí tu respuesta]
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
 
 ## 4. Cómo compilar y ejecutar
 
@@ -89,7 +92,115 @@ Se implementaron las funciones del módulo en include/caracteristica.h (formateo
 Copien aquí la salida completa de la terminal al ejecutar el escenario obligatorio (sección 2.4 de `PROYECTO.md`). Los equipos 1 y 2 copian la corrida del programa base, antes de su cambio.
 
 ```
-[Inserta aquí tu respuesta]
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: camion
+Tipo de vehiculo no valido.
+Tipos validos: SUV, SEDAN, COMPACTO
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: suv
+Entrada registrada.
+Tipo: SUV
+Codigo del lote: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Entrada registrada.
+Tipo: SUV
+Codigo del lote: SUV-02
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Zona llena: no hay cajones libres para SUV.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 3
+
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3
+SUV           X  X  -
+SEDAN         .  .  -
+COMPACTO      .  .  .
+
+X: ocupado  .: libre  -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2
+Codigo de lote: suv-01
+Salida registrada.
+Lote liberado: SUV-01
+================================
+  ESTACIONAMIENTO LA SALLE
+  TICKET DE SALIDA
+================================
+Folio:   0001
+Lote:    SUV-01
+Tipo:    SUV
+Tarifa:  $40
+================================
+  Gracias por su visita
+================================
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 1
+Tipo de vehiculo: SUV
+Entrada registrada.
+Tipo: SUV
+Codigo del lote: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 2
+Codigo de lote: suv-02
+Salida registrada.
+Lote liberado: SUV-02
+================================
+  ESTACIONAMIENTO LA SALLE
+  TICKET DE SALIDA
+================================
+Folio:   0002
+Lote:    SUV-02
+Tipo:    SUV
+Tarifa:  $40
+================================
+  Gracias por su visita
+================================
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+Opcion: 4
+--- RESUMEN DE TICKETS ---
+Tickets emitidos: 2
+Total cobrado: $80
 ```
 
 ## 9. Receta del menú
@@ -106,9 +217,9 @@ Enlace a la documentación de cada integrante.
 
 | Módulo | Documentación |
 | --- | --- |
-| 1 | [Inserta aquí tu respuesta] |
-| 2 | [entrada.h] |
-| 3 | [Inserta aquí tu respuesta] |
+| 1 | [26162_modulo] |
+| 2 | [26110_modulo.md] |
+| 3 | [26082_modulo.md] |
 | 4 | [26164_modulo.md] |
 | 5 | [26078_modulo.md] |
 | 6 | [26146_modulo.md] |
