@@ -109,9 +109,11 @@ inicializarCatalogo(est) ;
             break;
         }
     
-        case 2: {
-
-            
+        case 2: {}
+case 3:{
+    mostrarMapa(est);
+    break;
+}
     (void)est;  // Borren esta linea cuando usen est en el menu.
     return 0;
-}
+ }

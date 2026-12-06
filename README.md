@@ -57,7 +57,10 @@ Describan cada registro (`struct`) del proyecto: qué datos guarda, qué operaci
 
 Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4): cómo se llaman, qué reciben, qué devuelven y qué módulos las usan.
 
-[Inserta aquí tu respuesta]
+inline Cajon* buscarCajon(Estacionamiento& est, const std::string& codigo)
+Esta función está en el módulo 4 y la usa el módulo 3 también, lo que recibe es el estacionamiento y también el código de carro, lo que devuelve es un apuntador al cajón que se encuentra y si el código no es válido devuelve un nullptr
+inline std::string armarCodigoLote(const Estacionamiento& est, int fila, int columna)
+Esta función está en el módulo 4 y la usa el módulo 2 también, lo que recibe es el estacionamiento, la fila y la columna donde está el cajón y lo que devuelve es el código de carro
 
 ## 7. Característica única
 

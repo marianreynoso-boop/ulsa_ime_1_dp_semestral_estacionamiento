@@ -27,6 +27,30 @@ void inicializarCatalogo(Estacionamiento& est) {
     est.tipos[1] = { "SEDAN", 2, 30 };
     est.tipos[2] = { "COMPACTO", 3, 20 };
 }
+
+TipoVehiculo* buscarTipo(Estacionamiento& est, const string& texto) {
+    string buscado = aMayusculas(texto);
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        if (aMayusculas(est.tipos[i]. nombre) ==buscado) {
+            return &est.tipos[i];
+        }
+    }
+    return nullptr;
+}
+int filaDeTipo(Estacionamiento& est, const TipoVehiculo* tipo){
+    return (int)(tipo - est.tipos);
+}
+
+void mostrarTiposValidos(Estacionamiento& est) {
+    cout << "Tipos validos: ";
+    for (int i = 0; i <NUM_TIPOS; i++) {
+        cout << est.tipos[i].nombre; 
+        if (i < NUM_TIPOS - 1) {
+            cout << ", ";
+        }
+    }
+    cout << endl;
+}
     
 
 // ---------- Antes de programar, responde en tu receta ----------
