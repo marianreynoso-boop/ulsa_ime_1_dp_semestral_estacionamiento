@@ -53,7 +53,13 @@ std::cout << std::setfill('0') << std::setw(4) << folio
 }
 
 inline void emitirTicketSalida(Estacionamiento& estacionamiento, Cajon* cajon, int filaTipo) {
-    if (cajon == nullptr || filaTipo < 0 || filaTipo >= NUM_TIPOS) {
-        return;
-    }
+if (cajon == nullptr || filaTipo < 0 || filaTipo >= NUM_TIPOS) {
+return;
+}
 
+int folioActual = estacionamiento.siguienteFolio;
+ int tarifaTipo = estacionamiento.tipos[filaTipo].tarifa;
+ std::string nombreTipo = estacionamiento.tipos[filaTipo].nombre;
+ std::string codigoLote = cajon->codigo;
+
+ 
