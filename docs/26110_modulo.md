@@ -70,12 +70,22 @@ FUNCION registrarEntrada (Estacionamiento)
 
 8. Marcar el cajon como ocupado
 
+9. Calcular la columna del cajon dentro de su fila
+
+10. Armar el codigo del lote con la fila y la columna (modulo 4)
+
+11. Mostrar mensaje de entrada registrada, el tipo y el codigo del lote
+
+12. Devolver el apuntador al cajon
+
 ]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Prueba a mano (capacidad SUV =2)
+
+- Tecleo 'moto' : el tipo no existe (paso 4)]
 
 ## 5. Reflexión del semestre
 
