@@ -91,7 +91,13 @@ FUNCION registrarEntrada (Estacionamiento)
 -Tecleo 'suv' por tercera vez : la columna llega a la capacidad (2) sin encontrar cajon libre, devuelvo 'nullptr' y muestro zona llena.
 -Se libera 'SUV-01' y tecleo 'suv' : el cajon 0 ya esta libre, muestro 'SUV-01' de nuevo.
 
-C]
+Correciones
+ El nombre de una funcion del modulo 1 : en registrarEntrada llamaba a mostrarTipos9est], pero VS Code marcaba el error , me marcaba indefinied y revise en catalogo.h y vi que la funcion se llama mostrar tipos validos , cambie la llamada y el error desaparecio.
+ Al hacer pull en GitHub Desktop, entrada.h quedo con
+   las marcas <<<<<<<, ======= y >>>>>>> y le faltaba parte de
+   registrarEntrada (la fila, la columna y el return). Resolvi el conflicto
+   dejando la funcion completa y compile de nuevo para confirmar que ya no
+   marcaba errores.
 
 ## 5. Reflexión del semestre
 
