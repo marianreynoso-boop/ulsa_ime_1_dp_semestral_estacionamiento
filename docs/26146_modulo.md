@@ -73,12 +73,12 @@ Si, se probo a mano con el escenario de salida de suv-01 y con el caso de salir 
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+Aprendi a dividir un programa en modulos, trabajar con struct, matrices y apuntadores sin recurrir a variables globales ni textos fijos de tipos, y conectar mi funcion en main.cpp cuidando los formatos de impresion y los casos sin datos.
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+Disenar la logica antes de programar, estructurar bien los datos y manejar apuntadores y memoria con orden, porque en Mecatronica los sistemas de control, sensores o robots fallan facil si la logica o los datos estan mal planteados.
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+Empezar desde antes con la receta, probar por partes conforme avanza el codigo y coordinarme mejor con el equipo para no andar cerrando detalles encima de la entrega.
