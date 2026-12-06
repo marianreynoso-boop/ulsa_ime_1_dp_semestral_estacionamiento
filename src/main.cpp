@@ -20,14 +20,15 @@
 #include "salida.h"
 #include "mapa.h"
 #include "caracteristica.h"
+using namespace std; 
 
 int main() {
     // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
 
-    // TODO: llenen el catalogo con la funcion del modulo 1.
-
+    // TODO: llenen el catalogo con la funcion (SUV, SEDAN, COMACTO).
+inicializarCatalogo(est) ;
     // CONEXION 0, al iniciar, antes del menu (equipo 1, validar el
     //             catalogo). Si el catalogo no es valido, el programa
     //             termina sin mostrar el menu.
@@ -85,6 +86,32 @@ int main() {
     // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
     // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
 
+   
+   int opcion; 
+   do {
+    cout<< endl;
+    cout << "1. Registrar entrada" << endl;
+    cout << "2. Registrar salida" << endl;
+    cout << "3. Mostrar mapa" << endl;
+    cout << "4. Salir" << endl;
+
+    opcion = leerEntero("Opcion: ");
+
+    switch (opcion) {
+        case 1: {
+            string tipo = leerCadena("Tipo de vehiculo: ");
+            if (buscarTipo(est, tipo) == nullptr) {
+                cout << "Tipo de vehiculo no valido. " << endl;
+                mostrarTiposValidos (est);
+            } else{ 
+                cout << "Pendiente: modulo 2 (entrada). " << endl;
+            }
+            break;
+        }
+    
+        case 2: {
+
+            
     (void)est;  // Borren esta linea cuando usen est en el menu.
     return 0;
 }
