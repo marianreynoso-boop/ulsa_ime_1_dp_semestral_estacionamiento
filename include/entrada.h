@@ -87,3 +87,4 @@ inline Cajon* registrarEntrada(Estacionamiento& est) {
         std::cout << "Zona llena: no hay cajones libres para " << tipo->nombre << "." << std::endl;
         return nullptr;
     }
+}
