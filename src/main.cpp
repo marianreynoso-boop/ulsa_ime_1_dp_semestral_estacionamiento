@@ -95,6 +95,7 @@ inicializarCatalogo(est) ;
         cout << "2. Registrar salida" << endl;
         cout << "3. Mostrar mapa" << endl;
         cout << "4. Salir" << endl;
+        
 
         opcion = leerEntero("Opcion: ");
 
