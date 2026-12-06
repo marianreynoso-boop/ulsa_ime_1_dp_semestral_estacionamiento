@@ -63,5 +63,5 @@ int folioActual = estacionamiento.siguienteFolio;
  std::string codigoLote = cajon->codigo;
 
 estacionamiento.ticketsEmitidos += 1;
-estacionamiento.totalCobrado += tarifaTipo
+estacionamiento.totalCobrado += tarifaTipo;
 estacionamiento.siguienteFolio += 1;
