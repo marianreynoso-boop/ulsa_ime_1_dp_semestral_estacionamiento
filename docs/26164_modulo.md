@@ -103,7 +103,7 @@ FIN FUNCIÓN
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Si, no corregí  nada]
 
 ## 5. Reflexión del semestre
 
@@ -113,8 +113,8 @@ FIN FUNCIÓN
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Se me hace que todo porque este semestre aprendimos las bases]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Organizar mejor mi tiempo y comenzar los proyectos con más anticipación para no dejar todo al final]
