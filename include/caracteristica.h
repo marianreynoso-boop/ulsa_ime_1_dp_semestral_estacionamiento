@@ -65,3 +65,31 @@ int folioActual = estacionamiento.siguienteFolio;
 estacionamiento.ticketsEmitidos += 1;
 estacionamiento.totalCobrado += tarifaTipo;
 estacionamiento.siguienteFolio += 1;
+    std::cout << "================================"
+    std::cout << "  ESTACIONAMIENTO LA SALLE\n";
+    std::cout << "  TICKET DE SALIDA\n";
+    std::cout << "================================\n";
+    std::cout << "Folio:   ";
+    imprimirFolio4Digitos(folioActual);
+    std::cout << "\n";
+    std::cout << "Lote:    " << codigoLote << "\n";
+    std::cout << "Tipo:    " << nombreTipo << "\n";
+    std::cout << "Tarifa:  $" << tarifaTipo << "\n";
+    std::cout << "================================\n";
+    std::cout << "  Gracias por su visita\n";
+    std::cout << "================================\n";
+
+    ```
+================================
+  ESTACIONAMIENTO LA SALLE
+  TICKET DE SALIDA
+================================
+Folio:   0001
+Lote:    SUV-01
+Tipo:    SUV
+Tarifa:  $40
+================================
+  Gracias por su visita
+================================
+```
+
