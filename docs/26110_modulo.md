@@ -35,7 +35,13 @@ Salidas:
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+[FUNCION buscarCajonLibre (Estacionamiento, fila)
+
+1. Obtener la capacidad del tipo que esta en la fila
+
+2. Poner columna en 0
+
+3. MIENTRAS columna sea menor que la capacidad HACER]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
