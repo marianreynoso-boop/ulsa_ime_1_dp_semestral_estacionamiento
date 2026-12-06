@@ -65,7 +65,7 @@ int folioActual = estacionamiento.siguienteFolio;
 estacionamiento.ticketsEmitidos += 1;
 estacionamiento.totalCobrado += tarifaTipo;
 estacionamiento.siguienteFolio += 1;
-    std::cout << "================================"
+    std::cout << "================================";
     std::cout << "  ESTACIONAMIENTO LA SALLE\n";
     std::cout << "  TICKET DE SALIDA\n";
     std::cout << "================================\n";
