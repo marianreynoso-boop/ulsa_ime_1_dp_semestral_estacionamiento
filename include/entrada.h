@@ -95,6 +95,7 @@ inline Cajon* registrarEntrada(Estacionamiento& est) {
 
     // La columna es la posicion del cajon dentro de su fila
     int columna = cajon - est.cajones[fila];
+    cajon->codigo = armarCodigoLote(est, fila, columna);
 
     std::cout << "Entrada registrada." << std::endl;
     std::cout << "Tipo: " << tipo->nombre << std::endl;

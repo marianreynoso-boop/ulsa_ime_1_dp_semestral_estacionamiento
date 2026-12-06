@@ -10,7 +10,7 @@
 //
 // Lean PROYECTO.md antes de escribir codigo.
 
-#include <iostream>
+#include <iostream> 
 
 #include "utilerias.h"
 #include "estacionamiento.h"
@@ -87,61 +87,61 @@ inicializarCatalogo(est) ;
     // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
 
    
-   int opcion; 
-   do {
-    cout<< endl;
-    cout << "1. Registrar entrada" << endl;
-    cout << "2. Registrar salida" << endl;
-    cout << "3. Mostrar mapa" << endl;
-    cout << "4. Salir" << endl;
+   int opcion;
 
-    opcion = leerEntero("Opcion: ");
+    do {
+        cout << endl;
+        cout << "1. Registrar entrada" << endl;
+        cout << "2. Registrar salida" << endl;
+        cout << "3. Mostrar mapa" << endl;
+        cout << "4. Salir" << endl;
 
-    switch (opcion) {
-        case 1: {
-            string tipo = leerCadena("Tipo de vehiculo: ");
-            if (buscarTipo(est, tipo) == nullptr) {
-                cout << "Tipo de vehiculo no valido. " << endl;
-                mostrarTiposValidos (est);
-            } else{ 
-                cout << "Pendiente: modulo 2 (entrada). " << endl;
+        opcion = leerEntero("Opcion: ");
+
+        switch (opcion) {
+            case 1: {
+                Cajon* cajon = registrarEntrada(est);
+
+                // CONEXION 1: punto para una caracteristica despues de la entrada.
+                (void)cajon;
+                break;
             }
-            break;
+
+            case 2: {
+                Cajon* cajon = registrarSalida(est);
+
+                // CONEXION 2: emitir el ticket solo si la salida fue valida.
+                if (cajon != nullptr) {
+                    int filaTipo = -1;
+
+                    for (int fila = 0; fila < NUM_TIPOS && filaTipo == -1; ++fila) {
+                        for (int columna = 0; columna < MAX_CAJONES; ++columna) {
+                            if (&est.cajones[fila][columna] == cajon) {
+                                filaTipo = fila;
+                                break;
+                            }
+                        }
+                    }
+
+                    emitirTicketSalida(est, cajon, filaTipo);
+                }
+                break;
+            }
+
+            case 3:
+                mostrarMapa(est);
+                break;
+
+            case 4:
+                // CONEXION 3: resumen antes de terminar.
+                mostrarResumenTickets(est);
+                break;
+
+            default:
+                cout << "Opcion no valida." << endl;
+                break;
         }
-    
-        case 2: {
-            bool liberarCajon (Cajon* cajon){
-   if (cajon == nullptr || !cajon->ocupado){
-    return false;
-   }
- cajon->ocupado=false;
- return true;
-}  
+    } while (opcion != 4);
 
-Cajon* registrarSalida (Estacionamiento& est){
-std::string codigo = leerCadena ("Codigo de lote: ");
-   codigo =aMayusculas (codigo);
-
-Cajon* cajon = buscarCajon(est, codigo);
-    if (cajon == nullptr){
-     std::cout<< "Error: codigo invalido o lote inexistente. \n";
-        return nullptr;   
-    } 
-    if (!liberarCajon (cajon)) {
-        std::cout << "Error: El lote ya estaba libre. \n";
-        return nullptr;
-    }
-    std::cout << "Salida registrada.\n";
-std::cout << "Lote liberado: " << codigo << "\n";
-return cajon;
-
-}
-        }
-case 3:{
-    mostrarMapa(est);
-    break;
-}
-    (void)est;  // Borren esta linea cuando usen est en el menu.
     return 0;
- }
 }

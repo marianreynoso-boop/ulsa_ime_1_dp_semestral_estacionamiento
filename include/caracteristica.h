@@ -52,8 +52,10 @@ std::cout << std::setfill('0') << std::setw(4) << folio
  << std::setfill(' ');
 }
 
+
 inline void emitirTicketSalida(Estacionamiento& estacionamiento, Cajon* cajon, int filaTipo) {
-if (cajon == nullptr || filaTipo < 0 || filaTipo >= NUM_TIPOS) {
+    if (cajon == nullptr || filaTipo < 0 || filaTipo >= NUM_TIPOS) {
+        std::cout << "No hay informacion para emitir el ticket.\n";
 return;
 }
 
