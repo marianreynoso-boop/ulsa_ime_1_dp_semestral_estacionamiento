@@ -24,9 +24,9 @@ Este modulo genera el ticket de salida con folio consecutivo (desde 0001) y tari
 
 Tu receta en pseudocódigo, escrita antes de programar.
 
-```
-[Inicio
-formatearFolio(folio)
+[
+Inicio
+formatearFolio
 MOSTRAR folio con ceros a la izquierda a 4 digitos
 RESTAURAR relleno de espacios
 FIN PROCEDIMIENTO
@@ -36,17 +36,17 @@ SI cajon == nullptr O filaTipo < 0 O filaTipo >= NUM_TIPOS
     RETORNAR
 FIN SI
 
-folio <- estacionamiento.siguienteFolio
-tarifa <- estacionamiento.tipos[filaTipo].tarifa
-tipo <- estacionamiento.tipos[filaTipo].nombre
+folio  estacionamiento.siguienteFolio
+tarifa estacionamiento.tipos[filaTipo].tarifa
+tipo  estacionamiento.tipos[filaTipo].nombre
 
-estacionamiento.ticketsEmitidos <- estacionamiento.ticketsEmitidos + 1
-estacionamiento.totalCobrado <- estacionamiento.totalCobrado + tarifa
-estacionamiento.siguienteFolio <- estacionamiento.siguienteFolio + 1
+estacionamiento.ticketsEmitidos -estacionamiento.ticketsEmitidos + 1
+estacionamiento.totalCobrado -estacionamiento.totalCobrado + tarifa
+estacionamiento.siguienteFolio - estacionamiento.siguienteFolio + 1
 
 MOSTRAR encabezado del ticket
 MOSTRAR folio formateado a 4 digitos
-MOSTRAR cajon->codigo
+MOSTRAR cajon-codigo
 MOSTRAR tipo
 MOSTRAR tarifa
 MOSTRAR despedida del ticket
