@@ -79,17 +79,3 @@ estacionamiento.siguienteFolio += 1;
     std::cout << "  Gracias por su visita\n";
     std::cout << "================================\n";
 
-    ```
-================================
-  ESTACIONAMIENTO LA SALLE
-  TICKET DE SALIDA
-================================
-Folio:   0001
-Lote:    SUV-01
-Tipo:    SUV
-Tarifa:  $40
-================================
-  Gracias por su visita
-================================
-```
-
