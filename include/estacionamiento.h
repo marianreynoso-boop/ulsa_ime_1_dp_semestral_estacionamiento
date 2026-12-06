@@ -43,6 +43,7 @@ struct TipoVehiculo {
 // Un cajon de la matriz del estacionamiento.
 struct Cajon {
     bool ocupado = false;
+    std::string codigo;
 
     // PISTA: mientras un vehiculo esta dentro, ¿que necesitas recordar de el?
     // PISTA: si una funcion recibe un apuntador a un Cajon, ¿como sabra
@@ -54,6 +55,9 @@ struct Cajon {
 struct Estacionamiento {
     TipoVehiculo tipos[NUM_TIPOS];          // Catalogo de tipos
     Cajon cajones[NUM_TIPOS][MAX_CAJONES];  // Fila: tipo. Columna: cajon - 1
+    int siguienteFolio = 1;
+    int ticketsEmitidos = 0;
+    int totalCobrado = 0;
 
     // PISTA: ¿hay datos que pertenecen a todo el estacionamiento y no a un
     //        solo cajon? Por ejemplo, un numero que avanza con cada ticket,
