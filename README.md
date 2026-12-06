@@ -123,5 +123,5 @@ Enlace a la documentación de cada integrante.
 
 | Parte | Integrante |
 | --- | --- |
-| Tema académico | [Inserta aquí tu respuesta] |
+| Tema académico | [Caracteristicas generales de c++] |
 | Demostración | [Inserta aquí tu respuesta] |
