@@ -97,12 +97,12 @@ C]
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Pues a ya entender un mas los apuntadores saber como llamar correctamente las funciones ]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Me serviria todo ya que se me hace una parte fundamental de la carrera en si  ]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Poner atencion desde el inicio y poder entender las cosas un poco mas rapido]
