@@ -109,9 +109,9 @@ Enlace a la documentación de cada integrante.
 | 1 | [Inserta aquí tu respuesta] |
 | 2 | [entrada.h] |
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [mapa.h] |
-| 5 | [Inserta aquí tu respuesta] |
-| 6 | [Inserta aquí tu respuesta] |
+| 4 | [26164_modulo.md] |
+| 5 | [26078_modulo.md] |
+| 6 | [26146_modulo.md] |
 
 <!-- En equipos de cinco, la fila 6 enlaza a docs/modulo_6/modulo.md. -->
 
