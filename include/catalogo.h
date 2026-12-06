@@ -38,7 +38,19 @@ TipoVehiculo* buscarTipo(Estacionamiento& est, const string& texto) {
     return nullptr;
 }
 int filaDeTipo(Estacionamiento& est, const TipoVehiculo* tipo){
-    
+    return (int)(tipo - est.tipos);
+}
+
+void mostrarTiposValidos(Estacionamiento& est) {
+    cout << "Tipos validos: ";
+    for (int i = 0; i <NUM_TIPOS; i++) {
+        cout << est.tipos[i].nombre; 
+        if (i < NUM_TIPOS - 1) {
+            cout << ", ";
+        }
+    }
+    cout << endl;
+}
     
 
 // ---------- Antes de programar, responde en tu receta ----------
