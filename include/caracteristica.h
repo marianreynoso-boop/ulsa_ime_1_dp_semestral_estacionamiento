@@ -65,7 +65,8 @@ int folioActual = estacionamiento.siguienteFolio;
 estacionamiento.ticketsEmitidos += 1;
 estacionamiento.totalCobrado += tarifaTipo;
 estacionamiento.siguienteFolio += 1;
-    std::cout << "================================"
+
+    std::cout << "================================";
     std::cout << "  ESTACIONAMIENTO LA SALLE\n";
     std::cout << "  TICKET DE SALIDA\n";
     std::cout << "================================\n";
@@ -78,9 +79,10 @@ estacionamiento.siguienteFolio += 1;
     std::cout << "================================\n";
     std::cout << "  Gracias por su visita\n";
     std::cout << "================================\n";
+}
 
 
-    inline void mostrarResumenTickets(const Estacionamiento& estacionamiento) {
+inline void mostrarResumenTickets(const Estacionamiento& estacionamiento) {
 std::cout << "--- RESUMEN DE TICKETS ---\n";
 if (estacionamiento.ticketsEmitidos == 0) {
     std::cout << "Tickets emitidos: 0\n";
