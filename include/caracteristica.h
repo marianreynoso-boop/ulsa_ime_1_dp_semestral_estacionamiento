@@ -51,3 +51,9 @@ inline void imprimirFolio4Digitos(int folio) {
 std::cout << std::setfill('0') << std::setw(4) << folio
  << std::setfill(' ');
 }
+
+inline void emitirTicketSalida(Estacionamiento& estacionamiento, Cajon* cajon, int filaTipo) {
+    if (cajon == nullptr || filaTipo < 0 || filaTipo >= NUM_TIPOS) {
+        return;
+    }
+
