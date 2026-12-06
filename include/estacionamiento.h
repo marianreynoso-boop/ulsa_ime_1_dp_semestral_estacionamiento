@@ -34,6 +34,7 @@ const int MAX_CAJONES = 3;
 struct TipoVehiculo {
     std::string nombre;
     int capacidad = 0;
+    int tarifa = 0;
 
     // PISTA: ¿un tipo de vehiculo tiene otros datos fijos que el programa
     //        necesite conocer? Por ejemplo, ¿cuanto se cobra por el?
