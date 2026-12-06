@@ -25,12 +25,49 @@ Este modulo genera el ticket de salida con folio consecutivo (desde 0001) y tari
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
-```
+[Inicio
+formatearFolio(folio)
+MOSTRAR folio con ceros a la izquierda a 4 digitos
+RESTAURAR relleno de espacios
+FIN PROCEDIMIENTO
+
+PROCEDIMIENTO emitirTicket(estacionamiento, cajon, filaTipo)
+SI cajon == nullptr O filaTipo < 0 O filaTipo >= NUM_TIPOS
+    RETORNAR
+FIN SI
+
+folio <- estacionamiento.siguienteFolio
+tarifa <- estacionamiento.tipos[filaTipo].tarifa
+tipo <- estacionamiento.tipos[filaTipo].nombre
+
+estacionamiento.ticketsEmitidos <- estacionamiento.ticketsEmitidos + 1
+estacionamiento.totalCobrado <- estacionamiento.totalCobrado + tarifa
+estacionamiento.siguienteFolio <- estacionamiento.siguienteFolio + 1
+
+MOSTRAR encabezado del ticket
+MOSTRAR folio formateado a 4 digitos
+MOSTRAR cajon->codigo
+MOSTRAR tipo
+MOSTRAR tarifa
+MOSTRAR despedida del ticket
+FIN PROCEDIMIENTO
+
+PROCEDIMIENTO mostrarResumenTickets(estacionamiento)
+MOSTRAR titulo del resumen
+SI estacionamiento.ticketsEmitidos == 0
+    MOSTRAR tickets emitidos: 0
+    MOSTRAR total cobrado: $0
+SINO
+    MOSTRAR tickets emitidos
+    MOSTRAR total cobrado
+FIN SI
+FIN PROCEDIMIENTO
+]
+
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+Si, se probo a mano con el escenario de salida de suv-01 y con el caso de salir sin haber emitido tickets. Se cuido validar que el apuntador al cajon no sea nullptr y restaurar el relleno con espacios (setfill(' ')) despues de imprimir el folio a 4 digitos.
 
 ## 5. Reflexión del semestre
 
