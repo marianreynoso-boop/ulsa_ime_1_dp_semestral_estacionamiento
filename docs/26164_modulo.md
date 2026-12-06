@@ -109,7 +109,7 @@ FIN FUNCIÓN
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Aprendí a usar apuntadores porque al momento de la explicación en clase no entendí bien y en el proyecto del tercer parcial no me tocó usarlos hasta ahorita]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
