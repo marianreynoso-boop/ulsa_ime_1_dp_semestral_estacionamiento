@@ -15,10 +15,10 @@
 #include <iostream>
 #include <iomanip>
 #include <string>
-#include <ctime>
 
 #include "utilerias.h"
 #include "estacionamiento.h"
+using namespace std;
 
 // ---------- Equipo 4: ticket de salida ----------
 //
