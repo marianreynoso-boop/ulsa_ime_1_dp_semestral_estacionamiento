@@ -67,3 +67,17 @@ inline Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
         }
     }
     return nullptr;
+}
+
+// Registra la entrada de un vehiculo.
+// Devuelve un apuntador al cajon ocupado, o nullptr si hubo rechazo.
+inline Cajon* registrarEntrada(Estacionamiento& est) {
+    std::string nombre = aMayusculas(leerCadena("Tipo de vehiculo: "));
+
+      // Modulo 1: buscar el tipo en el catalogo
+    TipoVehiculo* tipo = buscarTipo(est, nombre);
+    if (tipo == nullptr) {
+        std::cout << "Tipo de vehiculo no valido." << std::endl;
+        mostrarTipos(est);
+        return nullptr;
+    }
