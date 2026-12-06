@@ -26,7 +26,7 @@ void inicializarCatalogo(Estacionamiento& est) {
     est.tipos[0] = { "SUV", 2, 40 };
     est.tipos[1] = { "SEDAN", 2, 30 };
     est.tipos[2] = { "COMPACTO", 3, 20 };
-
+}
     
 
 // ---------- Antes de programar, responde en tu receta ----------
