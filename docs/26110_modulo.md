@@ -62,12 +62,30 @@ FUNCION registrarEntrada (Estacionamiento)
 
 4. Si el tipo no existe, mostrar mensaje de tipo no valido, mostrar los tipos validos y devolver nullptr
 
+5. Calcular la fila del tipo (posicion del tipo en el catalogo)
+
+6. Buscar el primer cajon libre de esa fila
+
+7. Si no hay cajon libre, mostrar mensaje de zona llena y devolver nullptr
+
+8. Marcar el cajon como ocupado
+
+9. Calcular la columna del cajon dentro de su fila
+
+10. Armar el codigo del lote con la fila y la columna (modulo 4)
+
+11. Mostrar mensaje de entrada registrada, el tipo y el codigo del lote
+
+12. Devolver el apuntador al cajon
+
 ]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Prueba a mano (capacidad SUV =2)
+
+- Tecleo 'moto' : el tipo no existe (paso 4)]
 
 ## 5. Reflexión del semestre
 
