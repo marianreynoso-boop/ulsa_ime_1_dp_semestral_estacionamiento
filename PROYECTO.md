@@ -98,7 +98,7 @@ Las cinco características tienen el mismo patrón: una **acción** que ocurre m
 | 1 | Nuevos tipos de vehículo | Agrega el tipo `MOTO` y valida el catálogo al iniciar | Mensaje de error si el catálogo es inválido | Al iniciar |
 | 2 | Incrementar la capacidad | Amplía las zonas y avisa cuando una zona se llena | Resumen de saturación al salir | Después de una entrada y antes de terminar |
 | 3 | Tiempo de estancia | Muestra la hora de entrada y de salida, y los segundos dentro | Resumen de estancias al salir | Después de una entrada, de una salida y antes de terminar |
-| 4 | Ticket de salida | Imprime un ticket con folio y tarifa | Resumen de tickets al salir | Después de una salida y antes de terminar |
+| 4 |  Ticket de salida | Imprime un ticket con folio y tarifa | Resumen de tickets al salir | Después de una salida y antes de terminar|
 | 5 | Reporte de ocupación | Opción nueva del menú | Lista de lotes ocupados y tabla de espacio por tipo | Opción nueva del menú |
 
 #### Equipo 1. Nuevos tipos de vehículo

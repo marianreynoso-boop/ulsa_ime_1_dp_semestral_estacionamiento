@@ -97,7 +97,58 @@ Copien aquí la salida completa de la terminal al ejecutar el escenario obligato
 Receta en pseudocódigo del programa principal: el menú y cómo se conecta con cada módulo y con la característica única.
 
 ```
-[Inserta aquí tu respuesta]
+[Declarar la variable opcion.
+Mostrar el menú principal:
+Registrar entrada
+Registrar salida
+Mostrar mapa
+Salir
+Solicitar al usuario que ingrese una opción
+Según la opción seleccionada:
+
+Caso 1: Registrar entrada
+Llamar al módulo registrarEntrada(est)
+Recibir el cajón asignado al vehículo
+Finalizar el caso
+
+Caso 2: Registrar salida
+Llamar al módulo registrarSalida(est)
+Recibir el cajón que se liberó
+Si la salida fue válida:
+Buscar la fila y columna del cajón liberado
+Identificar el tipo de vehículo
+Llamar a la característica única emitirTicketSalida(est, cajon, filaTipo)
+Imprimir el ticket con folio y tarifa
+Finalizar el caso
+
+Caso 3: Mostrar mapa
+Llamar al módulo mostrarMapa(est)
+Mostrar el estado actual de los cajones del estacionamiento.
+Finalizar el caso
+
+Caso 4: Salir
+Llamar a la característica única mostrarResumenTickets(est)
+Mostrar el resumen de tickets registrados
+Finalizar el programa
+
+Opción no válida
+Mostrar el mensaje "Opción no válida"
+Repetir el menú mientras la opción sea diferente de 4
+
+Fin
+
+Módulo 	                ¿Qué realiza?
+registrarEntrada(est)/ Registra la entrada y asigna un cajón disponible.
+
+registrarSalida(est)/ Registra la salida y libera el cajón ocupado.
+
+emitirTicketSalida(est, cajon, filaTipo)/ Característica única: imprime el ticket con folio y tarifa después de una salida válida.
+
+3mostrarMapa(est)/ Muestra el mapa actualizado del estacionamiento.
+
+mostrarResumenTickets(est)/ Característica única: presenta el resumen de tickets antes de terminar el programa.
+
+La conexión de tu característica única se realiza en dos momentos: el ticket se imprime después de una salida válida, y el resumen de tickets se muestra cuando el usuario selecciona salir del programa.]
 ```
 
 ## 10. Documentación individual
