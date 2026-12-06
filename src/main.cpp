@@ -109,12 +109,39 @@ inicializarCatalogo(est) ;
             break;
         }
     
-        case 2: {}
+        case 2: {
+            bool liberarCajon (Cajon* cajon){
+   if (cajon == nullptr || !cajon->ocupado){
+    return false;
+   }
+ cajon->ocupado=false;
+ return true;
+}  
+
+Cajon* registrarSalida (Estacionamiento& est){
+std::string codigo = leerCadena ("Codigo de lote: ");
+   codigo =aMayusculas (codigo);
+
+Cajon* cajon = buscarCajon(est, codigo);
+    if (cajon == nullptr){
+     std::cout<< "Error: codigo invalido o lote inexistente. \n";
+        return nullptr;   
+    } 
+    if (!liberarCajon (cajon)) {
+        std::cout << "Error: El lote ya estaba libre. \n";
+        return nullptr;
+    }
+    std::cout << "Salida registrada.\n";
+std::cout << "Lote liberado: " << codigo << "\n";
+return cajon;
+
+}
+        }
 case 3:{
     mostrarMapa(est);
     break;
 }
-    (void)est;  // Borren esta linea cuando usen est en el menu.
-    return 0;
+    
+
  }
 }

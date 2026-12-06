@@ -85,18 +85,24 @@ FUNCION registrarEntrada (Estacionamiento)
 
 [Prueba a mano (capacidad SUV =2)
 
-- Tecleo 'moto' : el tipo no existe (paso 4)]
+- Tecleo 'moto' : el tipo no existe (paso 4), muestro los tipos validos y devuelvo 'nullptr'.
+- Tecleo 'suv': fila 0, el cajon 0 esta libre, lo ocupo y muestro 'SUV-01'
+-Tecleo 'suv' otra vez: el cajon 0 esta ocupado, el cajon 1 esta libre, muestro 'SUV-02'
+-Tecleo 'suv' por tercera vez : la columna llega a la capacidad (2) sin encontrar cajon libre, devuelvo 'nullptr' y muestro zona llena.
+-Se libera 'SUV-01' y tecleo 'suv' : el cajon 0 ya esta libre, muestro 'SUV-01' de nuevo.
+
+C]
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Pues a ya entender un mas los apuntadores saber como llamar correctamente las funciones ]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Me serviria todo ya que se me hace una parte fundamental de la carrera en si  ]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Poner atencion desde el inicio y poder entender las cosas un poco mas rapido]
