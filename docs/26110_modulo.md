@@ -21,7 +21,14 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+[Entradas:
+- El `Estacionamiento`, por referencia, porque la función modifica el cajón que ocupa.
+- El tipo de vehículo, que el usuario teclea.
+
+Salidas:
+- Imprime "Entrada registrada.", el tipo y el código del lote.
+-En un rechazo imprime un mensaje (tipo no válido con la lista de tipos, o zona llena).
+- Devuelve un apuntador al `Cajon` ocupado, o `nullptr` si hubo rechazo. Así `main.cpp` puede conectar la característica única]
 
 ## 4. Receta
 
