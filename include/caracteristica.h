@@ -50,3 +50,4 @@
 inline void imprimirFolio4Digitos(int folio) {
 std::cout << std::setfill('0') << std::setw(4) << folio
  << std::setfill(' ');
+}
