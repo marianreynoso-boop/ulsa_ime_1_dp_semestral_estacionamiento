@@ -55,3 +55,35 @@
 //     }
 //
 // ---------- Escribe aqui tus funciones ----------
+// Busca el primer cajon libre de la fila (zona) indicada, de izquierda a derecha.
+// Solo recorre hasta la capacidad del tipo, no hasta MAX_CAJONES.
+// Devuelve un apuntador al Cajon, o nullptr si la zona esta llena.
+inline Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
+    int capacidad = est.tipos[fila].capacidad;
+
+    for (int columna = 0; columna < capacidad; columna++) {
+        if (!est.cajones[fila][columna].ocupado) {
+            return &est.cajones[fila][columna];
+        }
+    }
+    return nullptr;
+}
+
+// Registra la entrada de un vehiculo.
+// Devuelve un apuntador al cajon ocupado, o nullptr si hubo rechazo.
+inline Cajon* registrarEntrada(Estacionamiento& est) {
+    std::string nombre = aMayusculas(leerCadena("Tipo de vehiculo: "));
+
+      // Modulo 1: buscar el tipo en el catalogo
+    TipoVehiculo* tipo = buscarTipo(est, nombre);
+    if (tipo == nullptr) {
+        std::cout << "Tipo de vehiculo no valido." << std::endl;
+        mostrarTipos(est);
+        return nullptr;
+    }
+    
+   Cajon* cajon = buscarCajonLibre(est, fila);
+    if (cajon == nullptr) {
+        std::cout << "Zona llena: no hay cajones libres para " << tipo->nombre << "." << std::endl;
+        return nullptr;
+    }
