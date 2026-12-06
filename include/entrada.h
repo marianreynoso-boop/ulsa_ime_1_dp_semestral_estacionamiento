@@ -81,3 +81,9 @@ inline Cajon* registrarEntrada(Estacionamiento& est) {
         mostrarTipos(est);
         return nullptr;
     }
+    
+   Cajon* cajon = buscarCajonLibre(est, fila);
+    if (cajon == nullptr) {
+        std::cout << "Zona llena: no hay cajones libres para " << tipo->nombre << "." << std::endl;
+        return nullptr;
+    }
