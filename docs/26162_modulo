@@ -8,7 +8,7 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 
 ## 1. Autor
 
-**Nombre:** [Nathaly Valdes ]  
+**Nombre:** [Nathaly Valdes]  
 **Matrícula:** [26162]  
 **Módulo:** [1]  
 **Archivo de código:** [Inserta aquí tu respuesta]
@@ -17,8 +17,7 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
-
+[en mi modulo es basicamente un registro de cada carro como SUV01, COMPACTO01 y SEDAN 01]
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
@@ -28,25 +27,36 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 ## 4. Receta
 
 Tu receta en pseudocódigo, escrita antes de programar.
+Catalogo de tipos
+inicializarCatalogo(catalogo)
+catalogo[0] = SUV, capacidad 2, tarifa 40
+catalogo[1] = SEDAN, capacidad 2, tarifa 30
+catalogo [2] = COMPACTO, capacidad 3, tarifa 20
 
-```
-[Inserta aquí tu respuesta]
-```
+
+buscarTipo (catalogo, texto) -> apuntador o nullptr
+ buscado = aMayusculas (texto)
+ Para cada tipo de catalogo:
+ SI aMayusculas (su nombre) ==buscando
+ regresar apuntador a ese tipo 
+ regresar nullptr
+ mostrarTiposValidos (catalogo)
+ PARA cada tipo: imrpimir su nombre
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[para serle sincera no la probe ya que me base en la que ya habia realizado anteriormente en mis proyectos solo la adecue a este proyecto y a las carasteristicas que se necesitaban]
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[basicamente a no dejar todo hasta al final y que si hace la diferencia saber de que se trata el proyecto antes de hacerlo y empezarlo a hacer con la receta y asi para hacerlo paso a paso]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[lo que mas se me va a quedar es la estructura que se tiene que usar para programar ya que yo pensaba que era mas facil pero me di cuenta que es un poco mas complejo, y lo que me va a servir durante toda mi carrera es el lenguaje c++ ya que lo puedo utilizar para hacer diferentes programas y se que esta materia es la base de toda mi carrera o uno de los pilares de la carrera ]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Cambiaria que al principio no le tome tanta importancia a la clase como deberia y debi de haber escrito las funciones que nos enseñaba no hasta al final, aunque siendole sincera al final si aprendi bastante en su clase]
