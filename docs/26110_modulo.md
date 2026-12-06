@@ -15,20 +15,33 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+[Este módulo registra la entrada de un vehículo al estacionamiento. Pide el tipo de vehículo, revisa que exista en el catálogo, busca el primer cajón libre de su zona y lo ocupa. Al final le muestra al usuario el código del lote donde quedó. Si el tipo no existe o la zona está llena, rechaza la entrada con un mensaje claro.]
 
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+[Entradas:
+- El `Estacionamiento`, por referencia, porque la función modifica el cajón que ocupa.
+- El tipo de vehículo, que el usuario teclea.
+
+Salidas:
+- Imprime "Entrada registrada.", el tipo y el código del lote.
+-En un rechazo imprime un mensaje (tipo no válido con la lista de tipos, o zona llena).
+- Devuelve un apuntador al `Cajon` ocupado, o `nullptr` si hubo rechazo. Así `main.cpp` puede conectar la característica única]
 
 ## 4. Receta
 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+[FUNCION buscarCajonLibre (Estacionamiento, fila)
+
+1. Obtener la capacidad del tipo que esta en la fila
+
+2. Poner columna en 0
+
+3. MIENTRAS columna sea menor que la capacidad HACER]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
