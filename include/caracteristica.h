@@ -79,3 +79,15 @@ estacionamiento.siguienteFolio += 1;
     std::cout << "  Gracias por su visita\n";
     std::cout << "================================\n";
 
+
+    inline void mostrarResumenTickets(const Estacionamiento& estacionamiento) {
+std::cout << "--- RESUMEN DE TICKETS ---\n";
+if (estacionamiento.ticketsEmitidos == 0) {
+    std::cout << "Tickets emitidos: 0\n";
+    std::cout << "Total cobrado: $0\n";
+} else {
+    std::cout << "Tickets emitidos: " << estacionamiento.ticketsEmitidos << "\n";
+    std::cout << "Total cobrado: $" << estacionamiento.totalCobrado << "\n";
+ }
+}
+
