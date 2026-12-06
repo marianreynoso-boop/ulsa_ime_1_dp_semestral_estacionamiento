@@ -63,21 +63,23 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 **¿Qué hace su característica y cómo se usa en el programa?**
 
-[Inserta aquí tu respuesta]
+Emite un ticket al salir un vehículo con folio consecutivo de 4 dígitos (empezando en 0001), código de lote, tipo de vehículo y tarifa correspondiente, actualizando el contador de tickets emitidos, el total cobrado y el siguiente folio. Al salir del programa muestra el resumen con el total de tickets emitidos y el monto total cobrado (o 0 tickets y $0 si no hubo salidas).
 
 **¿En qué archivos está su código y en qué punto de conexión de `main.cpp` se llama?**
 
-[Inserta aquí tu respuesta]
+El código está en include/caracteristica.h y usa las estructuras y campos definidos en include/estacionamiento.h. 
+En src/main.cpp se conecta en dos puntos: al completar una salida válida (llamando a la emisión del ticket con el cajón liberado y su índice de tipo) y al seleccionar la opción de salir del programa (llamando al resumen de tickets). 
 
 **¿Qué cambió en el diseño para cumplir los requerimientos de su característica (registros, constantes, funciones)?** Los equipos 1 y 2 expliquen también qué líneas de `estacionamiento.h` cambiaron y por qué no tuvieron que tocar ningún módulo.
 
-[Inserta aquí tu respuesta]
+En TipoVehiculo: se agregó int tarifa y sus valores iniciales en CATALOGO_INICIAL (40, 30, 20).
+En Cajon: se agregó std::string codigo para conservar el código del lote (como SUV-01).
+En Estacionamiento: se agregaron siguienteFolio, ticketsEmitidos y totalCobrado para llevar el consecutivo y los acumulados de toda la ejecución.
+Se implementaron las funciones del módulo en include/caracteristica.h (formateo de folio a 4 dígitos, emisión de ticket de salida y resumen final). 
 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
-```
-[Inserta aquí tu respuesta]
-```
+
 
 ## 8. Corrida del escenario
 
