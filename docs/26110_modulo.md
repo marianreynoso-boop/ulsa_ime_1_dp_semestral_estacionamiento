@@ -62,6 +62,14 @@ FUNCION registrarEntrada (Estacionamiento)
 
 4. Si el tipo no existe, mostrar mensaje de tipo no valido, mostrar los tipos validos y devolver nullptr
 
+5. Calcular la fila del tipo (posicion del tipo en el catalogo)
+
+6. Buscar el primer cajon libre de esa fila
+
+7. Si no hay cajon libre, mostrar mensaje de zona llena y devolver nullptr
+
+8. Marcar el cajon como ocupado
+
 ]
 ```
 
