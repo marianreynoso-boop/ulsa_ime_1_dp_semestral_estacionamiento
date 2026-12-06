@@ -18,11 +18,9 @@
 
 #include <iostream>
 #include <string>
-
 #include "utilerias.h"
 #include "estacionamiento.h"
 #include "catalogo.h"
-#include "codigos_lote.h"
 
 // ---------- Antes de programar, responde en tu receta ----------
 //
