@@ -107,7 +107,7 @@ Enlace a la documentación de cada integrante.
 | 1 | [Inserta aquí tu respuesta] |
 | 2 | [Inserta aquí tu respuesta] |
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [Inserta aquí tu respuesta] |
+| 4 | [mapa.h] |
 | 5 | [Inserta aquí tu respuesta] |
 | 6 | [Inserta aquí tu respuesta] |
 
