@@ -74,7 +74,7 @@ inline Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
 inline Cajon* registrarEntrada(Estacionamiento& est) {
     std::string nombre = aMayusculas(leerCadena("Tipo de vehiculo: "));
 
-      // Modulo 1: buscar el tipo en el catalogo
+    // Modulo 1: buscar el tipo en el catalogo
     TipoVehiculo* tipo = buscarTipo(est, nombre);
     if (tipo == nullptr) {
         std::cout << "Tipo de vehiculo no valido." << std::endl;
@@ -82,7 +82,10 @@ inline Cajon* registrarEntrada(Estacionamiento& est) {
         return nullptr;
     }
 
-   Cajon* cajon = buscarCajonLibre(est, fila);
+    // La fila es la posicion del tipo en el arreglo de tipos
+    int fila = tipo - est.tipos;
+
+    Cajon* cajon = buscarCajonLibre(est, fila);
     if (cajon == nullptr) {
         std::cout << "Zona llena: no hay cajones libres para " << tipo->nombre << "." << std::endl;
         return nullptr;
@@ -90,3 +93,13 @@ inline Cajon* registrarEntrada(Estacionamiento& est) {
 
     // Ocupar el cajon a traves del apuntador (modifica la matriz, no una copia)
     cajon->ocupado = true;
+
+    // La columna es la posicion del cajon dentro de su fila
+    int columna = cajon - est.cajones[fila];
+
+    std::cout << "Entrada registrada." << std::endl;
+    std::cout << "Tipo: " << tipo->nombre << std::endl;
+    std::cout << "Codigo del lote: " << armarCodigoLote(est, fila, columna) << std::endl;
+
+    return cajon;
+}

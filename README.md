@@ -4,20 +4,20 @@
 
 ## 1. Equipo
 
-**Número de equipo:** [Inserta aquí tu respuesta]  
-**Característica única:** [Inserta aquí tu respuesta]  
-**Tema académico:** [Inserta aquí tu respuesta]
+**Número de equipo:** [4]  
+**Característica única:** [Ticket de salida]  
+**Tema académico:** [Caracteristicas Generales de C++]
 
 ## 2. Integrantes
 
 | Módulo | Matrícula | Nombre | Usuario de GitHub | Tema |
 | --- | --- | --- | --- | --- |
-| 1 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Catálogo de tipos |
-| 2 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de entrada |
-| 3 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de salida |
-| 4 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Códigos de lote |
-| 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
-| 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
+| 1 | [26162] | [Nathaly Valdes] | [nathalyvaldes-droid] | Catálogo de tipos |
+| 2 | [26110] | [Lucia Tavares] | [luciatavarespinosa] | Registro de entrada |
+| 3 | [26082] | [Marian Reynoso] | [marianreynoso-boop] | Registro de salida |
+| 4 | [26164] | [Maximiliano Muños] | [MaximilianoM08] | Códigos de lote |
+| 5 | [26078] | [Gilberto Cantu] | [CantuGP11] | Mapa del estacionamiento |
+| 6 | [26146] | [Oliver Lopez] | [oliverlopez-svg] | Característica única |
 
 > **Nota:** en los equipos de 5 integrantes, todos contribuyen al módulo 6. En esa fila escriban "Todo el equipo".
 

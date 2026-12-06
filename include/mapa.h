@@ -18,6 +18,8 @@
 #include <iomanip>
 
 #include "estacionamiento.h"
+using namespace std;
+
 
 // ---------- Antes de programar, responde en tu receta ----------
 //
