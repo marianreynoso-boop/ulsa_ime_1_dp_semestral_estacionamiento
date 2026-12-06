@@ -60,3 +60,10 @@
 // Devuelve un apuntador al Cajon, o nullptr si la zona esta llena.
 inline Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
     int capacidad = est.tipos[fila].capacidad;
+
+    for (int columna = 0; columna < capacidad; columna++) {
+        if (!est.cajones[fila][columna].ocupado) {
+            return &est.cajones[fila][columna];
+        }
+    }
+    return nullptr;
