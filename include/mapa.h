@@ -43,7 +43,7 @@ using namespace std;
 //
 // ---------- Escribe aqui tus funciones ----------
 inline void mostrarEncabezadoMapa(){
-std::cout << "/n--- MAPA DEL ESTACIONAMIENTO ---/n";
+std::cout << "\n--- MAPA DEL ESTACIONAMIENTO ---\n";
 std::cout << std::left << std::setw(12) << "TIPO";
 for (int columna = 0; columna < MAX_CAJONES; ++columna) {
     std::cout <<std::right << std::setw(3)
