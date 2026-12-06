@@ -55,3 +55,8 @@
 //     }
 //
 // ---------- Escribe aqui tus funciones ----------
+// Busca el primer cajon libre de la fila (zona) indicada, de izquierda a derecha.
+// Solo recorre hasta la capacidad del tipo, no hasta MAX_CAJONES.
+// Devuelve un apuntador al Cajon, o nullptr si la zona esta llena.
+inline Cajon* buscarCajonLibre(Estacionamiento& est, int fila) {
+    int capacidad = est.tipos[fila].capacidad;
