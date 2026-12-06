@@ -41,7 +41,28 @@ Tu receta en pseudocódigo, escrita antes de programar.
 
 2. Poner columna en 0
 
-3. MIENTRAS columna sea menor que la capacidad HACER]
+3. MIENTRAS columna sea menor que la capacidad HACER
+
+4. Si el cajon de la fila y la columna esta libre, devolver su apuntador
+
+5. Sumar 1 a columna
+
+6. FIN MIENTRAS
+
+7. Devolver nullptr, porque la zona esta llena
+
+
+FUNCION registrarEntrada (Estacionamiento)
+
+1. Pedir al usuario el tipo de vehiculo
+
+2. Leer tipo y pasarlo a mayusculas
+
+3. Buscar el tipo en el catalogo (modulo 1)
+
+4. Si el tipo no existe, mostrar mensaje de tipo no valido, mostrar los tipos validos y devolver nullptr
+
+]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
